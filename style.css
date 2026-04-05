@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0a0f2c;
+  color: white;
+}
+
+/* Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #050816;
+}
+
+nav a {
+  color: #00bfff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+/* Banner */
+.banner {
+  text-align: center;
+  padding: 120px 20px;
+  background: linear-gradient(135deg, #001f4d, #003366);
+}
+
+.banner h2 {
+  font-size: 50px;
+  color: #00bfff;
+}
+
+button {
+  padding: 10px 25px;
+  background: #00bfff;
+  border: none;
+  color: black;
+  font-weight: bold;
+}
+
+/* Sections */
+.about, .team {
+  padding: 50px;
+  text-align: center;
+}
+
+.team {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  padding: 30px;
+  background: #111a40;
+  border: 1px solid #00bfff;
+}
